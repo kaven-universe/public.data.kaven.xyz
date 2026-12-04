@@ -1,0 +1,14 @@
+{
+  "version": "0.2.6",
+  "notes": "# Kaven Git 0.2.6\n\n- Refresh the affected window when files or refs change outside Kaven Git.\n  Open multiple repositories by dropping their folders together.\n- Scroll and select across large change lists in both List and Tree views.\n  Follow branch and merge relationships in the commit graph.\n- Preserve staged edits when discarding unstaged changes. Protect unselected\n  files and nested repositories during batch operations.\n- Locate stashes by commit ID when applying, popping, or deleting them,\n  including during a pull with automatic stashing.\n- Merge configuration changes from multiple windows. Selective import\n  updates the chosen settings, and export includes changes saved by other\n  windows. New and backup branch names have separate histories and defaults.\n- Share English and Simplified Chinese translations between the main window\n  and the tray menu. Fix duplicate title-bar maximize actions.\n\n## Compatibility\n\nThe release uses the existing application, installation, and configuration\npaths. Repositories using the reftable reference format support stash\npreview and apply. Pop and delete report that removal is unavailable and\nleave the stash intact.",
+  "pub_date": "2026-12-03T02:19:01Z",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQURwN0dwUHdTSlU3bTF1ZzdzQVg0eUc2MHEyNTEyQ2xBVjhrVWhPMUZEM1cyZHZ1VjNjZHFCaldHd1VqTEwrcDRsRlJlUkE3d3JoR3dFZDV0akdjWm04OVBKZ0w2WGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjY0MDA4CWZpbGU6S2F2ZW4gR2l0XzAuMi42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNgppbDhocC8za2RyOUZocjZudm56SWlzQ3hyYzQxbVdyVGZlU0ZQc0pEcWVkUi9tZHd5WFBMK1VycW5pb1NWOEJUTHBUaGlqQWlwMWtBZXFGOWoxQ05BQT09Cg==",
+      "urls": [
+        "https://github.com/kaven-universe/kaven-git/releases/download/v0.2.6/Kaven.Git_0.2.6_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-git/releases/download/0.2.6/Kaven.Git_0.2.6_x64-setup.exe"
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "latest": "0.1.1",
+  "versions": [
+    {
+      "version": "0.1.1",
+      "pub_date": "2026-12-03T13:49:34.1199064+00:00",
+      "notes": "- Restored reliable screenshot shortcuts when taking consecutive captures from an empty desktop.\n- Fixed cursor refresh after right-click cancellation and removed selection-overlay window transitions.\n- Added a unified application log with a clear action and simplified the settings layout.",
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-capture/0.1.1.json",
+        "https://public.data.wuwenkai.com/json/kaven-capture/0.1.1.json"
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "pub_date": "2026-12-03T19:30:44.3147301+08:00",
+      "notes": "Corrects the default installation directory in the Windows setup wizard. The application version remains 0.1.0.",
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-capture/0.1.0.json",
+        "https://public.data.wuwenkai.com/json/kaven-capture/0.1.0.json"
+      ]
+    }
+  ]
+}

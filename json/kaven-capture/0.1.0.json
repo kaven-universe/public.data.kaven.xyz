@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "channel": "stable",
+  "notes": "Corrects the default installation directory in the Windows setup wizard. The application version remains 0.1.0.",
+  "pub_date": "2026-12-03T19:30:44.3147301+08:00",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQkM4dUdOVWg2ZHZ6RXRtbTJKa0JaL0RkN25uN3ZtWGhFby9aUTNGQ0ZqL2hzUVU3dFlSSFNNT0J6U2gyc2hPUGl0STJrOVVHUjI4ZXVNeHozUTl0c1ROUDN4U0JZR2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjk3NDQzCWZpbGU6S2F2ZW4tQ2FwdHVyZV8wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKbmlIY2lJZS9JVXFsanU5a1UweHlsSjVBb1FuOTlaNXJUaXpxRTZCZnRHeHhuTkJDckkxMzlDZVg3VTFLR3R5WDRCUTJnS2gwdVpYdzBJRTlyQkw1REE9PQo=",
+      "urls": [
+        "https://github.com/kaven-universe/kaven-capture/releases/download/0.1.0/Kaven-Capture_0.1.0_x64-setup.exe"
+      ]
+    }
+  }
+}
