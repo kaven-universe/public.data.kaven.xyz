@@ -1,0 +1,32 @@
+{
+  "latest": "0.1.2",
+  "versions": [
+    {
+      "version": "0.1.2",
+      "pub_date": "2026-12-12T16:54:16.3513026+08:00",
+      "notes": "关于页面改为独立窗口，统一关于页面与在线壁纸预设的公共数据访问。",
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.2.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.2.json"
+      ]
+    },
+    {
+      "version": "0.1.1",
+      "pub_date": "2026-12-12T13:21:46.785334+08:00",
+      "notes": "修复侧栏切换时内容区显示上一页或空白的问题。",
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.1.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.1.json"
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "pub_date": "2026-12-12T12:55:04.4202327+08:00",
+      "notes": "Kaven Assistant 0.1.0 首发。管理程序自启动和资源管理器右键菜单，支持虚拟桌面切换、壁纸、自动锁定、备份及托盘工具。",
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.0.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.0.json"
+      ]
+    }
+  ]
+}

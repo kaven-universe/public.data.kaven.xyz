@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "notes": "Kaven Assistant 0.1.0 首发。管理程序自启动和资源管理器右键菜单，支持虚拟桌面切换、壁纸、自动锁定、备份及托盘工具。",
+  "pub_date": "2026-12-12T12:55:04.4202327+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.0/Kaven-Assistant_0.1.0_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.0/Kaven-Assistant_0.1.0_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFowb01GT2Z6LzZSdHl4TlhuVmRuNmJQYWdzZzNhQnlzbEZWb0Q3a3k2N244UEgwRDltcDdrVnAyUnRSalZlZW9xV2VaTTQ5VUhPWlRMQXpUQlBUMXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDUxMzA0CWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMApZRjBCdVlmR3J6VjdOU2I4QUx1ZXhrdXlCcmZrbFFuK2ZmTHFKTFJpaVlXQWhiS0RNK0M2YUhRbHZFb2VtK2gveHk2SWJ1NFprMUV5bEEvL1V0VjhDUT09Cg=="
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "version": "0.1.4",
+  "channel": "stable",
+  "notes": "- 托盘「关于」改用共享的独立窗口，直接从托盘打开。\n- 「关于」的联系信息和政策链接支持共享公共数据镜像。",
+  "pub_date": "2026-12-12T17:17:38.5700089+08:00",
+  "platforms": {
+    "windows-x86_64": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-capture/releases/download/0.1.4/Kaven-Capture_0.1.4_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-capture/releases/download/0.1.4/Kaven-Capture_0.1.4_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQkM4dUdOVWg2ZG9MUU1jVENkcmxING1Ud0pSVElGcDlnMTVLdnB6S2tZVDFzcU95RGEzazc2WTBSM1hqcEhFMlhmbm9oWEw0SlNIS1RQL1lGakJUOWV1dkNJcXZzZVFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY3MDU4CWZpbGU6S2F2ZW4tQ2FwdHVyZV8wLjEuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQKSDZlTXMrOXRLM0NiVlJ5TDdvRjZXRitzYWszc0F3Z0FhZHZ0eWFaVWdtMkxVV2xzV1J6UE95bHQ1VFBFZ1lMS2lrQ1FRRHRkZ1djQ0J3S2lSa2xPRGc9PQo="
+    }
+  }
+}

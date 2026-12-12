@@ -1,0 +1,14 @@
+{
+  "version": "0.1.2",
+  "notes": "关于页面改为独立窗口，统一关于页面与在线壁纸预设的公共数据访问。",
+  "pub_date": "2026-12-12T16:54:16.3513026+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.2/Kaven-Assistant_0.1.2_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.2/Kaven-Assistant_0.1.2_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFRHOEE2UFdIQTdwVVlsS2prU3BMYkJMTUZWaGRBNmpTcjQ4THNnaGJaU3FwMkhXTE1SbjRQWkhUSTRWVzBrOVIxa2RtVkp2ZEtwNjh2dmMvdHZ0SUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY1NjU1CWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMgpLbVg5R1hMWWkwMVI1amsxT2h1b1IrSTh1WThuemxmMWJ0eUwvdnIxc1RRcDFacktqK0VZY3B3MTZYMzFsOHhXNDVHdy9VaFRORDVXdFBhUE5oZElBUT09Cg=="
+    }
+  }
+}

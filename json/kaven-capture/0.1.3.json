@@ -1,0 +1,15 @@
+{
+  "version": "0.1.3",
+  "channel": "stable",
+  "notes": "- 支持 Windows 管理员登录自启动。首次从托盘以管理员身份重启并保存设置后，后续登录无需重复确认 UAC。\n- 改进截图遮罩首帧的显示时序，等待截图和视口尺寸匹配后再显示。\n- 托盘「关于」独立打开，保留检查更新。重复启动时激活已有实例。\n- 更新 JSON 依赖，修复 RustSec 已披露的问题。",
+  "pub_date": "2026-12-12T14:53:14.2752621+08:00",
+  "platforms": {
+    "windows-x86_64": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-capture/releases/download/0.1.3/Kaven-Capture_0.1.3_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-capture/releases/download/0.1.3/Kaven-Capture_0.1.3_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQkM4dUdOVWg2ZHRGWVdmaWIvSmxReStxWndFd1VaSkFDb3BEcmU5TjBwbXNlZExtcUxpV2hRdDdoQk9jMHBCeUtSK3M1Z053S3A2eXZ2aENQYi9yWCtkaVRlQzZSMGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDU4MzkzCWZpbGU6S2F2ZW4tQ2FwdHVyZV8wLjEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjMKQ25tVXdlR3dYdVZnMDlnTXN5UXI1TTBncXVScVBwYUdGZ2hJWC9uby9US0FGRDRzekZuQzF0MnkvOFh6eHMrZ0hRdEpLQWNIUll0d0hMa2NxUS94QUE9PQo="
+    }
+  }
+}

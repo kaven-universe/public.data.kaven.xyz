@@ -1,0 +1,14 @@
+{
+  "version": "0.2.7",
+  "notes": "# Kaven Git 0.2.7\n\n- Return to the previous branch after checking out a commit. Reset to a selected\n  commit from History with a choice to retain working changes or discard them.\n- Use List or Tree view for changed files in History and stashes. Hide\n  unavailable menu actions.\n- View Git commands and their output in execution order in a single log.\n  Use the dialog close button to cancel a running command after confirmation.\n- Manage appearance, Git defaults, repository data, updates, and diagnostic\n  logging from grouped Options. Git operations write structured diagnostic\n  records to the application log file.\n- Close a window explicitly from the title bar context menu and reopen the app\n  from the tray after closing its last window.\n- Keep repository refreshes responsive while file previews load, and show\n  recovery actions if the application window fails to start.\n\n## Compatibility\n\nExisting installations keep their application, configuration, and log paths.\nThis release uses the existing configuration schema and signed Windows x64\nNSIS updater format.\n",
+  "pub_date": "2026-12-08T15:23:13.7965764+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-git/releases/download/v0.2.7/Kaven.Git_0.2.7_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-git/releases/download/0.2.7/Kaven.Git_0.2.7_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQURwN0dwUHdTSmVRbjdvZG12T0pGMWxRcjJuNjBqMFlQMWRvTkJNV1pFVjRIYXJUZ09BeGNmYkZGV0NVUDluWmZ5TFR3OFhINzMveEJBejZEbGh3a2pXSjFLVXBrOHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE0NTkzCWZpbGU6S2F2ZW4gR2l0XzAuMi43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuNwpWUHkySGhsQ2ZvY1FJZGZLemZLVWlxQ0tvU2QrRGFuOHdRMnppL2pSaHk0UGY0R0RKSUVxbkEzbjNGcFIzNmNUR0NIY0ZONjQ2empzWDZQbVdmbDNBZz09Cg=="
+    }
+  }
+}

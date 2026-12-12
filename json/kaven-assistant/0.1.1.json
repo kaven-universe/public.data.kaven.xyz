@@ -1,0 +1,14 @@
+{
+  "version": "0.1.1",
+  "notes": "修复侧栏切换时内容区显示上一页或空白的问题。",
+  "pub_date": "2026-12-12T13:21:46.785334+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.1/Kaven-Assistant_0.1.1_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.1/Kaven-Assistant_0.1.1_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFhKTTJLVmZpY2gvbitmQ3JNUnZvUjc5MXd3ZkM0eXhGdUF6RUh2KzJDQ05ycVp4YUtvclRSRGQyZzVSWWhFcTdEWXROdFdWbkxHbVIwLzFLb0dQS0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDUyOTA2CWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMQpwWVJ1emJGMWVsYnZWZDVlblgwSVQ3KzlpRmNhZFRHNVNRYm9hUjRac1RrRWNhbmxIVzh0RlVlcDBURVZrWlVEUjRWR3ZEOVJpNFNHbFVEd1dpdk9Edz09Cg=="
+    }
+  }
+}
