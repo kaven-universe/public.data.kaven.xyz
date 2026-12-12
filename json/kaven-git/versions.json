@@ -1,10 +1,27 @@
 {
-  "latest": "0.2.8",
+  "latest": "0.2.9",
   "versions": [
+    {
+      "version": "0.2.9",
+      "pub_date": "2026-12-12T17:39:46.1801661+08:00",
+      "notes": "Opens About in a standalone window and displays release notes in the selected language.",
+      "notesByLocale": {
+        "en": "# Kaven Git 0.2.9\n\n- About now opens in a standalone window from Help or the tray.\n- Release notes follow the selected application language when a translation is available.\n- About retrieves update and application information through the shared mirror service.\n\n## Compatibility\n\nExisting installations keep their configuration and repositories. This release continues to use the signed Windows x64 NSIS updater format.\n",
+        "zh-CN": "# Kaven Git 0.2.9\n\n- 从「帮助」菜单或托盘打开「关于」时，使用独立窗口。\n- 发布说明优先显示应用当前语言的译文。\n- 「关于」通过共享镜像服务获取更新和应用信息。\n\n## 兼容性\n\n现有配置和仓库会保留。本版本继续使用已签名的 Windows x64 NSIS 更新包。\n"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.2.9.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.2.9.json"
+      ]
+    },
     {
       "version": "0.2.8",
       "pub_date": "2026-12-12T13:52:40.3018016+08:00",
       "notes": "Unifies About, improves update installation and virtual desktop handling, and simplifies the tray menu.",
+      "notesByLocale": {
+        "en": "# Kaven Git 0.2.8\n\n- Open About from Help or the tray. Both entries show the same version and update information.\n- Follow installer download progress. Update installation waits for Kaven Git to finish saving configuration.\n- Use the simplified tray menu, with About grouped with Restart and Exit.\n- Improve how windows are reopened from the tray across Windows virtual desktops by using the shared desktop integration.\n\n## Compatibility\n\nExisting installations retain their configuration and repositories. This release continues to use the signed Windows x64 NSIS updater format.\n",
+        "zh-CN": "# Kaven Git 0.2.8\n\n- 可从「帮助」菜单或系统托盘打开「关于」，两个入口显示同样的版本和更新信息。\n- 支持查看安装包下载进度。安装更新前会等待 Kaven Git 保存配置。\n- 简化托盘菜单，将「关于」与「重启」「退出」放在同一组。\n- 通过共享桌面模块，改善在 Windows 虚拟桌面之间从托盘重新打开窗口的行为。\n\n## 兼容性\n\n现有配置和仓库会保留。本版本继续使用已签名的 Windows x64 NSIS 更新包。\n"
+      },
       "urls": [
         "https://public.data.kaven.xyz/json/kaven-git/0.2.8.json",
         "https://public.data.wuwenkai.com/json/kaven-git/0.2.8.json"

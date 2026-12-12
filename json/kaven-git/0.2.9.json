@@ -1,0 +1,18 @@
+{
+  "version": "0.2.9",
+  "notes": "# Kaven Git 0.2.9\n\n- About now opens in a standalone window from Help or the tray.\n- Release notes follow the selected application language when a translation is available.\n- About retrieves update and application information through the shared mirror service.\n\n## Compatibility\n\nExisting installations keep their configuration and repositories. This release continues to use the signed Windows x64 NSIS updater format.\n",
+  "notesByLocale": {
+    "en": "# Kaven Git 0.2.9\n\n- About now opens in a standalone window from Help or the tray.\n- Release notes follow the selected application language when a translation is available.\n- About retrieves update and application information through the shared mirror service.\n\n## Compatibility\n\nExisting installations keep their configuration and repositories. This release continues to use the signed Windows x64 NSIS updater format.\n",
+    "zh-CN": "# Kaven Git 0.2.9\n\n- 从「帮助」菜单或托盘打开「关于」时，使用独立窗口。\n- 发布说明优先显示应用当前语言的译文。\n- 「关于」通过共享镜像服务获取更新和应用信息。\n\n## 兼容性\n\n现有配置和仓库会保留。本版本继续使用已签名的 Windows x64 NSIS 更新包。\n"
+  },
+  "pub_date": "2026-12-12T17:39:46.1801661+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-git/releases/download/v0.2.9/Kaven.Git_0.2.9_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-git/releases/download/0.2.9/Kaven.Git_0.2.9_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQURwN0dwUHdTSlNRalZ3WDBCY1dWL0pJWnFrRUZncFY5aGtObkRkN2M5M1VhaVk0N2lyNkVWNGpOZjJQYk9oblpTb0JSalY5N29KL1FpVTJoZzNCTDdOeW92dVNaOFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY4Mzg1CWZpbGU6S2F2ZW4gR2l0XzAuMi45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuOQptR1dPa0JOZXpxcFd4UWw3LzJsVFZqcXBEQlYxNGdYTUs3bW9OVDUrbnhTZ0lOeXRJMlBSdGhwUEJnTXNCY0dhNTVxZDBkMXVKSm1ySzlGSEsvVFFDZz09Cg=="
+    }
+  }
+}
