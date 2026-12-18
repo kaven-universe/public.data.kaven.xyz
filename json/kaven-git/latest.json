@@ -1,17 +1,17 @@
 {
-  "version": "0.2.9",
+  "version": "0.2.10",
   "release_notes": {
-    "en": "# Kaven Git 0.2.9\n\n- About now opens in a standalone window from Help or the tray.\n- Release notes follow the selected application language when a translation is available.\n- About retrieves update and application information through the shared mirror service.\n\n## Compatibility\n\nExisting installations keep their configuration and repositories. This release continues to use the signed Windows x64 NSIS updater format.\n",
-    "zh-CN": "# Kaven Git 0.2.9\n\n- 从「帮助」菜单或托盘打开「关于」时，使用独立窗口。\n- 发布说明优先显示应用当前语言的译文。\n- 「关于」通过共享镜像服务获取更新和应用信息。\n\n## 兼容性\n\n现有配置和仓库会保留。本版本继续使用已签名的 Windows x64 NSIS 更新包。\n"
+    "en": "# Kaven Git 0.2.10\n\n- Use consistent forms and progress dialogs across Git operations.\n- Follow update download and installation progress, with retries across verified mirrors.\n- Open About centered over the window that launched it and keep your unsaved Options edits.\n- Manage startup and restart from the tray, with safeguards for pending edits.\n- Improve the reliability of discarding large sets of changes.\n\n## Compatibility\n\nExisting settings and repository lists are retained. This release uses the signed Windows x64 NSIS update format.\n",
+    "zh-CN": "# Kaven Git 0.2.10\n\n- 统一 Git 操作的表单和进度对话框。\n- 显示更新下载和安装进度，下载失败时可重试经过验证的镜像。\n- 「关于」窗口在调用它的窗口上居中显示，并保留「选项」中尚未保存的修改。\n- 可从托盘管理开机启动和重启，并保护尚未保存的编辑。\n- 提升批量丢弃文件修改的可靠性。\n\n## 兼容性\n\n保留现有设置和仓库列表。本版本使用已签名的 Windows x64 NSIS 更新包。\n"
   },
-  "pub_date": "2026-12-12T17:39:46.1801661+08:00",
+  "pub_date": "2026-12-19T06:16:41.3455634+08:00",
   "platforms": {
     "windows-x86_64-nsis": {
       "urls": [
-        "https://github.com/kaven-universe/kaven-git/releases/download/v0.2.9/Kaven.Git_0.2.9_x64-setup.exe",
-        "https://gitee.com/kaven-universe/kaven-git/releases/download/0.2.9/Kaven.Git_0.2.9_x64-setup.exe"
+        "https://github.com/kaven-universe/kaven-git/releases/download/0.2.10/Kaven.Git_0.2.10_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-git/releases/download/0.2.10/Kaven.Git_0.2.10_x64-setup.exe"
       ],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQURwN0dwUHdTSlNRalZ3WDBCY1dWL0pJWnFrRUZncFY5aGtObkRkN2M5M1VhaVk0N2lyNkVWNGpOZjJQYk9oblpTb0JSalY5N29KL1FpVTJoZzNCTDdOeW92dVNaOFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDY4Mzg1CWZpbGU6S2F2ZW4gR2l0XzAuMi45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuOQptR1dPa0JOZXpxcFd4UWw3LzJsVFZqcXBEQlYxNGdYTUs3bW9OVDUrbnhTZ0lOeXRJMlBSdGhwUEJnTXNCY0dhNTVxZDBkMXVKSm1ySzlGSEsvVFFDZz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQURwN0dwUHdTSmJxcHM5UHJFUUV2VEt1Q3pPTVdKQmR3aXB6MG1lVTd5RHNhbE1rYWJ1Qm82QVBvRU9adW1BdkQ5VW1NeS8rZVZIWDNhV1ZGdlZPckVXdDk2dUdKUlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjMyMjAwCWZpbGU6S2F2ZW4gR2l0XzAuMi4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEwCkpSQVZQQmVEME9tYzhwRWczRXU2cUJZSlNsQW1pcElKTGJHdHI0cDRmbzJoV0IyM3ZQS25PRXBBYUdYMXpFaU8rZVh3YVd3d1FVT0NSTlVSdUxIakRnPT0K"
     }
   }
 }
