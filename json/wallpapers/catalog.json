@@ -1,0 +1,38 @@
+{
+  "$schema": "https://public.data.kaven.xyz/json/wallpapers/schema.json",
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "name": "Lorem Picsum",
+      "description": "Returns a random photo at the requested width and height.",
+      "tags": ["photography", "random"],
+      "url": "https://picsum.photos/",
+      "random": true,
+      "parameters": [
+        { "name": "width", "location": "path", "valueFrom": "displayWidth", "required": true, "minimum": 1, "maximum": 5000, "fallback": 2560 },
+        { "name": "height", "location": "path", "valueFrom": "displayHeight", "required": true, "minimum": 1, "maximum": 5000, "fallback": 1440 },
+        { "name": "random", "location": "query", "valueFrom": "nonce", "required": false }
+      ]
+    },
+    {
+      "name": "Unsplash - Lago di Braies",
+      "description": "Luca Bravo's photograph of a boathouse on Lago di Braies in the Dolomites.",
+      "tags": ["photography", "landscape", "mountains", "lake"],
+      "url": "https://images.unsplash.com/photo-1470770841072-f978cf4d019e?fit=crop",
+      "random": false,
+      "parameters": [
+        { "name": "w", "location": "query", "valueFrom": "displayWidth", "required": false, "minimum": 1, "maximum": 8192 },
+        { "name": "h", "location": "query", "valueFrom": "displayHeight", "required": false, "minimum": 1, "maximum": 8192 },
+        { "name": "q", "location": "query", "valueFrom": "quality", "required": false, "minimum": 1, "maximum": 100 }
+      ]
+    },
+    {
+      "name": "NASA - The Day the Earth Smiled",
+      "description": "Cassini's backlit panorama of Saturn and its rings, with Earth visible in the distance.",
+      "tags": ["space", "saturn"],
+      "url": "https://images-assets.nasa.gov/image/PIA17172/PIA17172~large.jpg",
+      "random": false,
+      "parameters": []
+    }
+  ]
+}

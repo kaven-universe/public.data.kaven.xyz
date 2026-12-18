@@ -1,0 +1,235 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://public.data.kaven.xyz/json/wallpapers/schema.json",
+  "title": "Public wallpaper sources",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "sources"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "format": "uri"
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/source"
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "random",
+        "parameters"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Optional display name. Clients can use the URL as the label when omitted."
+        },
+        "description": {
+          "type": "string",
+          "pattern": "\\S",
+          "description": "Optional plain-text description of the image or provider."
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Optional category or subject tags for the wallpaper source."
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://[^\\s{}]+$",
+          "description": "Base URL. Use parameter definitions for dynamic path segments and query arguments."
+        },
+        "random": {
+          "type": "boolean",
+          "description": "The endpoint can return a different image each time it is requested."
+        },
+        "parameters": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/parameter"
+          },
+          "description": "Path parameters are appended in the declared order. Names must be unique within each location."
+        }
+      }
+    },
+    "positiveInteger": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 4294967295
+    },
+    "parameter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "location",
+        "valueFrom",
+        "required"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_-]+$",
+          "description": "Query argument name or a descriptive name for a positional path segment."
+        },
+        "location": {
+          "enum": [
+            "path",
+            "query"
+          ]
+        },
+        "valueFrom": {
+          "enum": [
+            "displayWidth",
+            "displayHeight",
+            "quality",
+            "nonce"
+          ]
+        },
+        "required": {
+          "type": "boolean",
+          "description": "The argument needs a value even when display information is unavailable. Optional arguments without a value are omitted."
+        },
+        "minimum": {
+          "$ref": "#/$defs/positiveInteger",
+          "default": 1
+        },
+        "maximum": {
+          "$ref": "#/$defs/positiveInteger",
+          "description": "Provider limit. Highest quality uses this value."
+        },
+        "fallback": {
+          "$ref": "#/$defs/positiveInteger",
+          "description": "Dimension used when display information cannot be read. Must be within the declared bounds."
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "location": {
+                "const": "path"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "required": {
+                "const": true
+              },
+              "valueFrom": {
+                "enum": [
+                  "displayWidth",
+                  "displayHeight"
+                ]
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "required": {
+                "const": true
+              },
+              "valueFrom": {
+                "enum": [
+                  "displayWidth",
+                  "displayHeight"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "fallback"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "valueFrom": {
+                "const": "quality"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "maximum"
+            ],
+            "properties": {
+              "location": {
+                "const": "query"
+              },
+              "maximum": {
+                "maximum": 100
+              }
+            },
+            "not": {
+              "required": [
+                "fallback"
+              ]
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "valueFrom": {
+                "const": "nonce"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "location": {
+                "const": "query"
+              },
+              "required": {
+                "const": false
+              }
+            },
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "minimum"
+                  ]
+                },
+                {
+                  "required": [
+                    "maximum"
+                  ]
+                },
+                {
+                  "required": [
+                    "fallback"
+                  ]
+                }
+              ]
+            },
+            "description": "A unique cache-busting argument is sent each time a random source is requested."
+          }
+        }
+      ]
+    }
+  }
+}

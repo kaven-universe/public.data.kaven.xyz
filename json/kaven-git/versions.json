@@ -1,0 +1,110 @@
+{
+  "latest": "0.2.9",
+  "versions": [
+    {
+      "version": "0.2.9",
+      "pub_date": "2026-12-12T17:39:46.1801661+08:00",
+      "release_notes": {
+        "en": "# Kaven Git 0.2.9\n\n- About now opens in a standalone window from Help or the tray.\n- Release notes follow the selected application language when a translation is available.\n- About retrieves update and application information through the shared mirror service.\n\n## Compatibility\n\nExisting installations keep their configuration and repositories. This release continues to use the signed Windows x64 NSIS updater format.\n",
+        "zh-CN": "# Kaven Git 0.2.9\n\n- 从「帮助」菜单或托盘打开「关于」时，使用独立窗口。\n- 发布说明优先显示应用当前语言的译文。\n- 「关于」通过共享镜像服务获取更新和应用信息。\n\n## 兼容性\n\n现有配置和仓库会保留。本版本继续使用已签名的 Windows x64 NSIS 更新包。\n"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.2.9.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.2.9.json"
+      ]
+    },
+    {
+      "version": "0.2.8",
+      "pub_date": "2026-12-12T13:52:40.3018016+08:00",
+      "release_notes": {
+        "en": "# Kaven Git 0.2.8\n\n- Open About from Help or the tray. Both entries show the same version and update information.\n- Follow installer download progress. Update installation waits for Kaven Git to finish saving configuration.\n- Use the simplified tray menu, with About grouped with Restart and Exit.\n- Improve how windows are reopened from the tray across Windows virtual desktops by using the shared desktop integration.\n\n## Compatibility\n\nExisting installations retain their configuration and repositories. This release continues to use the signed Windows x64 NSIS updater format.\n",
+        "zh-CN": "# Kaven Git 0.2.8\n\n- 可从「帮助」菜单或系统托盘打开「关于」，两个入口显示同样的版本和更新信息。\n- 支持查看安装包下载进度。安装更新前会等待 Kaven Git 保存配置。\n- 简化托盘菜单，将「关于」与「重启」「退出」放在同一组。\n- 通过共享桌面模块，改善在 Windows 虚拟桌面之间从托盘重新打开窗口的行为。\n\n## 兼容性\n\n现有配置和仓库会保留。本版本继续使用已签名的 Windows x64 NSIS 更新包。\n"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.2.8.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.2.8.json"
+      ]
+    },
+    {
+      "version": "0.2.7",
+      "pub_date": "2026-12-08T15:23:13.7965764+08:00",
+      "release_notes": {"en": "# Kaven Git 0.2.7\n\n- Return to the previous branch after checking out a commit. Reset to a selected\n  commit from History with a choice to retain working changes or discard them.\n- Use List or Tree view for changed files in History and stashes. Hide\n  unavailable menu actions.\n- View Git commands and their output in execution order in a single log.\n  Use the dialog close button to cancel a running command after confirmation.\n- Manage appearance, Git defaults, repository data, updates, and diagnostic\n  logging from grouped Options. Git operations write structured diagnostic\n  records to the application log file.\n- Close a window explicitly from the title bar context menu and reopen the app\n  from the tray after closing its last window.\n- Keep repository refreshes responsive while file previews load, and show\n  recovery actions if the application window fails to start.\n\n## Compatibility\n\nExisting installations keep their application, configuration, and log paths.\nThis release uses the existing configuration schema and signed Windows x64\nNSIS updater format.\n"},
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.2.7.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.2.7.json"
+      ]
+    },
+    {
+      "version": "0.2.6",
+      "pub_date": "2026-12-03T02:19:01Z",
+      "release_notes": {"en": "# Kaven Git 0.2.6\n\n- Refresh the affected window when files or refs change outside Kaven Git.\n  Open multiple repositories by dropping their folders together.\n- Scroll and select across large change lists in both List and Tree views.\n  Follow branch and merge relationships in the commit graph.\n- Preserve staged edits when discarding unstaged changes. Protect unselected\n  files and nested repositories during batch operations.\n- Locate stashes by commit ID when applying, popping, or deleting them,\n  including during a pull with automatic stashing.\n- Merge configuration changes from multiple windows. Selective import\n  updates the chosen settings, and export includes changes saved by other\n  windows. New and backup branch names have separate histories and defaults.\n- Share English and Simplified Chinese translations between the main window\n  and the tray menu. Fix duplicate title-bar maximize actions.\n\n## Compatibility\n\nThe release uses the existing application, installation, and configuration\npaths. Repositories using the reftable reference format support stash\npreview and apply. Pop and delete report that removal is unavailable and\nleave the stash intact."},
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.2.6.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.2.6.json"
+      ]
+    },
+    {
+      "version": "0.2.5",
+      "pub_date": "2026-11-24T09:22:19Z",
+      "release_notes": {"en": "Adds startup and workflow preferences, streamlines saved-input controls, improves Git output rendering, and updates audited Rust dependencies."},
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.2.5.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.2.5.json"
+      ]
+    },
+    {
+      "version": "0.2.4",
+      "pub_date": "2026-11-19T08:15:12Z",
+      "release_notes": {"en": "Improves large change-set workflows, transfer progress, and multi-window virtual-desktop behavior."},
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.2.4.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.2.4.json"
+      ]
+    },
+    {
+      "version": "0.2.3",
+      "pub_date": "2026-11-18T11:03:30Z",
+      "release_notes": {"en": "Adds selective configuration transfer, safer unpushed-commit editing, external-change refresh, and close-to-tray behavior."},
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.2.3.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.2.3.json"
+      ]
+    },
+    {
+      "version": "0.2.2",
+      "pub_date": "2026-11-17T08:38:04Z",
+      "release_notes": {"en": "Replaces the withdrawn 0.2.1 installer and fixes the Windows multi-window deadlock."},
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.2.2.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.2.2.json"
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "pub_date": "2026-11-17T07:16:35Z",
+      "release_notes": {"en": "Adds multi-window virtual desktop workflows, per-desktop repository restore, and localized tray controls."},
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.2.0.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.2.0.json"
+      ]
+    },
+    {
+      "version": "0.1.1",
+      "pub_date": "2026-11-11T06:41:49Z",
+      "release_notes": {"en": "Adds signed automatic updates."},
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.1.1.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.1.1.json"
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "pub_date": "2026-11-06T02:49:58Z",
+      "release_notes": {"en": "Initial Kaven Git release."},
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-git/0.1.0.json",
+        "https://public.data.wuwenkai.com/json/kaven-git/0.1.0.json"
+      ]
+    }
+  ]
+}

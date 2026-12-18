@@ -1,0 +1,17 @@
+{
+  "version": "0.1.5",
+  "release_notes": {
+    "en": "You can now rename the Kaven Assistant menu in File Explorer. When you select multiple files or folders and choose Open with VS Code, each item opens in its own window. Comparing two files still opens one diff view. These changes require the separately installed Kaven Explorer extension 0.1.0.8.",
+    "zh-CN": "资源管理器中的 Kaven Assistant 菜单现在可以自定义名称。多选文件或文件夹后，选择「用 VS Code 打开」会为每项单独打开一个窗口。比较两个文件时仍在同一窗口显示差异。这些改动需要单独安装或更新 Kaven 资源管理器扩展至 0.1.0.8。"
+  },
+  "pub_date": "2026-12-16T17:48:58.6314133+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.5/Kaven-Assistant_0.1.5_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.5/Kaven-Assistant_0.1.5_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFJ5V3dUWGk2TWhuckRuWXhiamNTWnJhR0U3WnBqbUNDYi83ZUlxbmxUaVpiN3ZPR0lmUUJxS1V1M0RjMnYxOXU0cm1UL0xwTVdnSWcra1NpT29haEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDE0NTM4CWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNQplaHNCc1djN1NMRFNhZ0d6VTFwSS9HSE9WcDNTTXM4ZzBtcy9zTmpjM3Y1VnBkKzZRelhIRUZqYVFjdEptTkRQRElneW83R1RISGNiVHJtSzV1RGxEUT09Cg=="
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "latest": "0.1.0",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "pub_date": "2026-12-16T09:17:09.1151977+08:00",
+      "release_notes": {
+        "en": "Kaven Network for Windows 11 x64 supports application and destination rules, proxy subscriptions, live traffic monitoring and diagnostics.\n\nTested on Windows 11 x64 build 26100. Windows 10 is outside the supported platforms. Compatibility is not guaranteed. Upgrade and rollback tests used a simulated earlier version. Live updates, public DNS recovery and compatibility with other VPNs and endpoint security tools remain unverified. A logging dependency has a maintenance warning.\n\nThe installer requires administrator access. Windows may display an unknown publisher warning. Verify the installer against SHA256SUMS before running it.\n\n[Mihomo 1.19.35 source code](https://github.com/MetaCubeX/mihomo/archive/refs/tags/v1.19.35.zip)",
+        "zh-CN": "Kaven Network 支持应用和目标地址规则、代理与订阅管理、实时流量监控和网络诊断。\n\n已在 Windows 11 x64（内部版本 26100）上测试，不承诺兼容 Windows 10。升级和回滚测试使用模拟旧版。在线升级、公网 DNS 恢复、与其他 VPN 及终端安全软件的兼容性仍待验证。日志组件的一项依赖存在维护警告。\n\n安装需要管理员权限，Windows 可能提示发布者未知。运行前请使用 SHA256SUMS 核对安装包。\n\n[Mihomo 1.19.35 源代码](https://github.com/MetaCubeX/mihomo/archive/refs/tags/v1.19.35.zip)"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-network/0.1.0.json",
+        "https://public.data.wuwenkai.com/json/kaven-network/0.1.0.json"
+      ]
+    }
+  ]
+}

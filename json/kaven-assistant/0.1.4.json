@@ -1,0 +1,17 @@
+{
+  "version": "0.1.4",
+  "release_notes": {
+    "en": "Export selected context menu items, merge them into your current menu, or restore defaults. Group separators stay with their commands. Settings now matches the other pages. The new VS Code commands and the All locations option require an updated Kaven Explorer extension, which is installed separately.",
+    "zh-CN": "右键菜单支持按需导出、合并导入和恢复默认配置，分隔线随菜单项保留。设置页布局和控件样式已统一。新增的用 VS Code 打开、比较两个文件和「所有位置」选项需要单独安装或更新 Kaven 资源管理器扩展。"
+  },
+  "pub_date": "2026-12-16T15:41:42.6016933+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.4/Kaven-Assistant_0.1.4_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.4/Kaven-Assistant_0.1.4_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcGYrbXZLMEEzbGNQQmhIQkFBWVdleThaWjFHSmlhUzR2WEZYcy9IQ2FRcWFYRXBiNTNUREk2cXppMmJqVXFjcE9DdWgzblA0REUxTXhGeDlFZEdhUXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDA2Njg0CWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNApndENiMHdrUE01ZTlqcUdGeUhuUWxyU05ZRmVtcDFkV1ZHQ2Y1QXVwaER4TU1jRHdWS3J1aThFWXdFZzVndlIwQXNySVA3b1RtU1BHdlp1am9vdnVCUT09Cg=="
+    }
+  }
+}
