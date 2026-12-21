@@ -1,6 +1,18 @@
 {
-  "latest": "0.1.10",
+  "latest": "0.1.11",
   "versions": [
+    {
+      "version": "0.1.11",
+      "pub_date": "2026-12-21T17:58:00.2734754+08:00",
+      "release_notes": {
+        "en": "Reapply now waits for Windows to confirm the File Explorer menu registration. Older checks can no longer bring back a warning after a successful repair. If registration still needs attention, the message stays above the action buttons.",
+        "zh-CN": "重新应用右键菜单后，助手会等待 Windows 确认扩展注册状态。修复成功后，先前的检查结果不会让警告再次出现。仍需处理的问题统一显示在操作按钮上方。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.11.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.11.json"
+      ]
+    },
     {
       "version": "0.1.10",
       "pub_date": "2026-12-21T17:49:52.6649109+08:00",

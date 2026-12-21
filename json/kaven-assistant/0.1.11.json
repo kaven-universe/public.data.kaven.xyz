@@ -1,0 +1,17 @@
+{
+  "version": "0.1.11",
+  "release_notes": {
+    "en": "Reapply now waits for Windows to confirm the File Explorer menu registration. Older checks can no longer bring back a warning after a successful repair. If registration still needs attention, the message stays above the action buttons.",
+    "zh-CN": "重新应用右键菜单后，助手会等待 Windows 确认扩展注册状态。修复成功后，先前的检查结果不会让警告再次出现。仍需处理的问题统一显示在操作按钮上方。"
+  },
+  "pub_date": "2026-12-21T17:58:00.2734754+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.11/Kaven-Assistant_0.1.11_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.11/Kaven-Assistant_0.1.11_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFFwQjlZbnhOaVhpRWtyb3BvNmcwMXhJTzFFdmsvTENwb0gzQURCV3FLczhabS9xM3ozS3hPSmNXVlBUZ1krN1BmWlJBZDdvR3VmUDJGQnV0RUY4eWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ3MDgwCWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS4xMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjExCkRZYXVZMDNUbm1EY2M2NTJsd01oTXZ2S2MrcXdFczRPUjdLYlB1RkE4cGNLN3orZDZFL0l0RGtrcjlzZ1M4ZGJ0cDlRbG0rTUtBd0U1cjMzWUU4bkNnPT0K"
+    }
+  }
+}
