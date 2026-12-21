@@ -1,0 +1,17 @@
+{
+  "version": "0.1.10",
+  "release_notes": {
+    "en": "Reapply now repairs an existing File Explorer development extension using files bundled with Kaven Assistant. The app checks registration and file contents instead of comparing version numbers. Menu feedback stays above the action buttons and clears after a successful repair.",
+    "zh-CN": "“重新应用”现在可用应用内置文件修复已注册的资源管理器开发扩展。应用按注册状态和文件内容判断是否需要修复，不再按版本号提示。菜单提示统一显示在操作按钮上方，修复成功后警告自动消失。"
+  },
+  "pub_date": "2026-12-21T17:49:52.6649109+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.10/Kaven-Assistant_0.1.10_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.10/Kaven-Assistant_0.1.10_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFZVbi9yUDZLTmxKaFlkeUtmTVRSUEJpTE9RYlhNQ3hxeUJNc0RtQXhCN3kzRW85VzFpSlZNT3ByamNhUk5ldkl1OFE4Y3JqU0FpMFA2S1VCWW1Vc3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2NTkyCWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwCm9SZGZnR1llbDBpYVZvQjU5TVltTm5TQzdkSmRibHEzdHNVbGgybGxDenpuUVlhMXpuRjFzZFlzZ3JqWDk5Z2ZSY2prY2FFWk80d1h3YllGVUVNM0R3PT0K"
+    }
+  }
+}

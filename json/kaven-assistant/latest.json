@@ -1,17 +1,17 @@
 {
-  "version": "0.1.9",
+  "version": "0.1.10",
   "release_notes": {
-    "en": "Tool windows now open relative to the window or tray icon you used. With the separately installed File Explorer extension 0.1.0.10, permanent deletion uses one movable dialog centered over the originating Explorer window. Long paths fit on one line and cancellation shows how many items were deleted.",
-    "zh-CN": "工具窗口会根据发起操作的窗口或托盘图标定位。配合单独安装的资源管理器扩展 0.1.0.10，永久删除的确认和进度共用一个可拖动的窗口，优先在来源窗口中居中显示。长路径单行显示，取消后可查看已删除的数量。"
+    "en": "Reapply now repairs an existing File Explorer development extension using files bundled with Kaven Assistant. The app checks registration and file contents instead of comparing version numbers. Menu feedback stays above the action buttons and clears after a successful repair.",
+    "zh-CN": "“重新应用”现在可用应用内置文件修复已注册的资源管理器开发扩展。应用按注册状态和文件内容判断是否需要修复，不再按版本号提示。菜单提示统一显示在操作按钮上方，修复成功后警告自动消失。"
   },
-  "pub_date": "2026-12-21T17:24:56.5410141+08:00",
+  "pub_date": "2026-12-21T17:49:52.6649109+08:00",
   "platforms": {
     "windows-x86_64-nsis": {
       "urls": [
-        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.9/Kaven-Assistant_0.1.9_x64-setup.exe",
-        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.9/Kaven-Assistant_0.1.9_x64-setup.exe"
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.10/Kaven-Assistant_0.1.10_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.10/Kaven-Assistant_0.1.10_x64-setup.exe"
       ],
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFpIeHJQdEZ2aWFFQUtTZU1SSVJKUnk4R0JUZUVPbGRzWEE2RVVBVU11WGd4NG9GaFlsczZRcXFoNDlVRXhoVHFGOTJnS2VIVE9yR3NZaHNmZ3VnYlFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ1MDk2CWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS45X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOQptZUUwOWVRS0xQS2F4MGJvRS9GOXNlMmxSYmdSTjZJOWo0NWhkdFl1QXNEZmtMN2ZwTDQxZTVHTVcvSGV2ZGFTU0d0ak1xWjU1MWZkcjFCSWcrNmJEdz09Cg=="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFZVbi9yUDZLTmxKaFlkeUtmTVRSUEJpTE9RYlhNQ3hxeUJNc0RtQXhCN3kzRW85VzFpSlZNT3ByamNhUk5ldkl1OFE4Y3JqU0FpMFA2S1VCWW1Vc3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ2NTkyCWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS4xMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEwCm9SZGZnR1llbDBpYVZvQjU5TVltTm5TQzdkSmRibHEzdHNVbGgybGxDenpuUVlhMXpuRjFzZFlzZ3JqWDk5Z2ZSY2prY2FFWk80d1h3YllGVUVNM0R3PT0K"
     }
   }
 }

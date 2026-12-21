@@ -1,6 +1,18 @@
 {
-  "latest": "0.1.9",
+  "latest": "0.1.10",
   "versions": [
+    {
+      "version": "0.1.10",
+      "pub_date": "2026-12-21T17:49:52.6649109+08:00",
+      "release_notes": {
+        "en": "Reapply now repairs an existing File Explorer development extension using files bundled with Kaven Assistant. The app checks registration and file contents instead of comparing version numbers. Menu feedback stays above the action buttons and clears after a successful repair.",
+        "zh-CN": "“重新应用”现在可用应用内置文件修复已注册的资源管理器开发扩展。应用按注册状态和文件内容判断是否需要修复，不再按版本号提示。菜单提示统一显示在操作按钮上方，修复成功后警告自动消失。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.10.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.10.json"
+      ]
+    },
     {
       "version": "0.1.9",
       "pub_date": "2026-12-21T17:24:56.5410141+08:00",
