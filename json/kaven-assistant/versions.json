@@ -1,6 +1,18 @@
 {
-  "latest": "0.1.12",
+  "latest": "0.1.13",
   "versions": [
+    {
+      "version": "0.1.13",
+      "pub_date": "2026-12-22T10:11:22.7316038+08:00",
+      "release_notes": {
+        "en": "Delete and Unlock dialogs now stay centered on the File Explorer window that opened them, even when you select a command near the bottom of a submenu. This update also fixes clipped corners and reduces flicker when closing dialogs. After updating, select Reapply in Context menu to update the extension.",
+        "zh-CN": "从子菜单底部选择“永久删除”或“解除占用”时，对话框也会在发起操作的资源管理器窗口中居中显示。修复了圆角边框断裂的问题，并减少关闭时的闪烁。更新后，请在“右键菜单”中点击“重新应用”以更新扩展。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.13.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.13.json"
+      ]
+    },
     {
       "version": "0.1.12",
       "pub_date": "2026-12-22T09:26:27.2989557+08:00",
