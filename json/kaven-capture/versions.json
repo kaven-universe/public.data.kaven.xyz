@@ -1,6 +1,18 @@
 {
-  "latest": "0.1.10",
+  "latest": "0.1.11",
   "versions": [
+    {
+      "version": "0.1.11",
+      "pub_date": "2026-12-23T10:23:59.2310522+08:00",
+      "release_notes": {
+        "en": "- Improve Print Screen handling when switching to full-screen apps and restore keyboard focus to the screenshot overlay.\n- Restore the annotation color picker and improve GIF window placement.\n- Check for updates at startup when enabled and show quieter periodic reminders.",
+        "zh-CN": "- 改善切换到全屏应用后 PrtSc 无响应的问题，让截图浮层能接收键盘操作。\n- 修复标注取色器，改进 GIF 窗口定位。\n- 开启自动更新检查后，启动时检查新版本，并减少定期提醒对操作的干扰。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-capture/0.1.11.json",
+        "https://public.data.wuwenkai.com/json/kaven-capture/0.1.11.json"
+      ]
+    },
     {
       "version": "0.1.10",
       "pub_date": "2026-12-18T10:46:26.4743581+08:00",
