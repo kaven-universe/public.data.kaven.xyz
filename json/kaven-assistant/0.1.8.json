@@ -1,0 +1,17 @@
+{
+  "version": "0.1.8",
+  "release_notes": {
+    "en": "Switch between Windows 11 and classic context menus and choose which menu icons to show. The app now follows the system language by default, checks for updates at startup and shows quiet reminders later. This release also improves deletion review, English tab layouts and title bar button highlights.",
+    "zh-CN": "可切换 Windows 11 和传统右键菜单，并单独隐藏菜单图标。应用默认跟随系统语言，启动时检查更新，后续以静默提示提醒新版本。改进了删除前的确认界面和英文标签页布局，标题栏按钮高亮改为直角。"
+  },
+  "pub_date": "2026-12-21T14:02:53.8535311+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.8/Kaven-Assistant_0.1.8_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.8/Kaven-Assistant_0.1.8_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFJ0MU1TV21BcE44eTd5L1hVbWNFSkpyaStGa1pCK0pzamZiN3FrRFI1TzFBcG1aUjRVR05KTEs5WkVrYVBhbmJ0bEpobHNaNDRMdEdveG9ORU9XT0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODMyOTczCWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS44X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuOAozZUlTSjhLVWVJMUMzQmpuakxSdzVRZDAzL3prTXdHV29yQklCSE1PTE1CSlVod2IxN1FMTHB6OHpwWkFKcDh6dHoxS3d1QjRQK2lMZVQ2S2lKYk1EZz09Cg=="
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "version": "0.1.8",
+  "channel": "stable",
+  "release_notes": {
+    "en": "- Stage the screenshot overlay before displaying its first frame to address animation and blur after extended idle time.\n- Start installation directly from the update result dialog in About.\n- Use Kaven Capture consistently in app messages, startup tasks, and the default watermark name.",
+    "zh-CN": "- 截图遮罩先以透明状态唤醒，等待渲染帧后再显示，处理长时间空闲后首截的动画和模糊。\n- 在「关于」的更新结果对话框中可直接开始安装。\n- 应用提示、启动任务和默认水印名称统一使用 Kaven Capture。"
+  },
+  "pub_date": "2026-12-16T13:52:48.9119272+08:00",
+  "platforms": {
+    "windows-x86_64": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-capture/releases/download/0.1.8/Kaven-Capture_0.1.8_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-capture/releases/download/0.1.8/Kaven-Capture_0.1.8_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQkM4dUdOVWg2ZGhycXZvQ0dPU3U5bzRsaS9lK1hvZ0NYeitmMUJvOHhHdXN4Y1lveXNJcFB1b3dpckpmU1ZpcGFQc2JBZDhpejNzbVVJbTRKaVVWY2VBdGJqT2FXdkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDAwMzY4CWZpbGU6S2F2ZW4tQ2FwdHVyZV8wLjEuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjgKYUhYZDNveVRmblRBcVJkenlsNm5Dc2FPZi80UXNoZnVSemdmblFPUDdXRThVaTlUMGxpWGIrczBlcUl2ODBCNmxPbmFONlJLcEJFNGQzTEVMcUl0QkE9PQo="
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.1.3",
+  "release_notes": {
+    "en": "You can now turn on wraparound separately for left and right virtual desktop switching. Taskbar shortcuts use the position where you release the mouse side button. The About window opens centered and shows release notes in your language. Startup settings stay in sync with the tray menu, and the app checks for ongoing work before restarting.",
+    "zh-CN": "虚拟桌面可分别开启向左和向右循环切换。任务栏快捷操作按鼠标侧键松开时的位置触发。关于窗口居中打开，并按当前语言显示版本说明。启动设置与托盘菜单保持同步，重启应用前会检查是否有正在进行的操作。"
+  },
+  "pub_date": "2026-12-15T11:41:23.4556194+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.3/Kaven-Assistant_0.1.3_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.3/Kaven-Assistant_0.1.3_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFZGclc0dnhzeDJaVXl6VHpVb0tOa3NlWDNFYkNiaE42aTU0TXVUNTRGeWw4M25IOW5wWSsxUW5qV2F3S0R4SS9MZEIvcXB5c2NyS1JBVHQ2S0d2S0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzA2MDgzCWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMwoxUmRRVVY5cFZiTGFmNk9Bc1d3QzJ6YUJvYi9OaWxSZEF5QTNlc2ZGVmRzbUFYNHZoZGF4L29IQ1JRK3NoUDFCNTZHaGpTUjFSdy9BUGg2RldsblhBUT09Cg=="
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.1.6",
+  "release_notes": {
+    "en": "Monitor hardware temperatures with live charts and audible alarms. Set a default threshold and override it by device type or sensor. Open grouped tools from the main window or tray, choose which tools keep running when closed, and restore the size and position of each window. About now opens over the current page.",
+    "zh-CN": "新增硬件温度曲线和超温声音警报，支持设置全局默认阈值，并按设备类型或单个传感器单独调整。主窗口和托盘中的工具已按用途分组，每个工具可独立设置关闭后在后台运行，并记住窗口大小和位置。「关于」对话框现在会在当前页面上方打开。"
+  },
+  "pub_date": "2026-12-17T15:54:12.4767633+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.6/Kaven-Assistant_0.1.6_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.6/Kaven-Assistant_0.1.6_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFpnOTZEZU5lSkNISkV3bW0wQWVPcVV1V3RhY3c5MnVXaExkdmRXcjl4OEhYS2x5N2ZmbmhpMDI5UEdWNWM5SWZWRm9WZzR4ZUd6cXcrS2JvZHNtcnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDk0MDUxCWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS42X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNgpNOE9OUkpMT0syamFscVBVSGJSSHVQdzZjK2JmTnU0S3o0Nk5GbkpDQ2VuTk1OUVhxQkJsM3owNk4xeGdoWHpIVFliaTRNTWhJR2grbnROM0dxbStBUT09Cg=="
+    }
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "latest": "0.1.15",
+  "versions": [
+    {
+      "version": "0.1.15",
+      "pub_date": "2027-01-01T08:07:44.4800042+08:00",
+      "release_notes": {
+        "en": "Reapply now skips unnecessary registration and asks before closing a busy Kaven menu extension. Extension package versions now follow Assistant releases. Windows sign-in launches and automatic update checks are staggered to reduce startup load.",
+        "zh-CN": "右键菜单扩展正常时，重新应用会跳过重复注册。扩展被占用时，可确认关闭该扩展并重试。扩展包版本随助手版本同步更新。登录 Windows 后，应用启动和自动更新检查会错开执行，减少启动时的负载。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.15.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.15.json"
+      ]
+    },
+    {
+      "version": "0.1.14",
+      "pub_date": "2026-12-28T15:35:39.0414514+08:00",
+      "release_notes": {
+        "en": "Improved taskbar mouse button detection when switching virtual desktops. Added timing logs to help diagnose delays when switching desktops or opening the tray menu.",
+        "zh-CN": "优化了在任务栏空白处使用鼠标侧键切换虚拟桌面时的响应速度。新增耗时日志，方便排查桌面切换和托盘右键菜单卡顿。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.14.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.14.json"
+      ]
+    },
+    {
+      "version": "0.1.13",
+      "pub_date": "2026-12-22T10:11:22.7316038+08:00",
+      "release_notes": {
+        "en": "Delete and Unlock dialogs now stay centered on the File Explorer window that opened them, even when you select a command near the bottom of a submenu. This update also fixes clipped corners and reduces flicker when closing dialogs. After updating, select Reapply in Context menu to update the extension.",
+        "zh-CN": "从子菜单底部选择“永久删除”或“解除占用”时，对话框也会在发起操作的资源管理器窗口中居中显示。修复了圆角边框断裂的问题，并减少关闭时的闪烁。更新后，请在“右键菜单”中点击“重新应用”以更新扩展。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.13.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.13.json"
+      ]
+    },
+    {
+      "version": "0.1.12",
+      "pub_date": "2026-12-22T09:26:27.2989557+08:00",
+      "release_notes": {
+        "en": "Reapply can now install the bundled File Explorer extension. The first installation asks for administrator approval to trust the shared Kaven certificate for all users. The extension warning clears after Windows confirms registration.",
+        "zh-CN": "“重新应用”现在可以安装内置的资源管理器右键菜单扩展。首次安装时会请求管理员授权，为所有用户信任 Kaven 共享证书。Windows 确认注册成功后，页面和侧栏的警告会同步消失。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.12.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.12.json"
+      ]
+    },
+    {
+      "version": "0.1.11",
+      "pub_date": "2026-12-21T17:58:00.2734754+08:00",
+      "release_notes": {
+        "en": "Reapply now waits for Windows to confirm the File Explorer menu registration. Older checks can no longer bring back a warning after a successful repair. If registration still needs attention, the message stays above the action buttons.",
+        "zh-CN": "重新应用右键菜单后，助手会等待 Windows 确认扩展注册状态。修复成功后，先前的检查结果不会让警告再次出现。仍需处理的问题统一显示在操作按钮上方。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.11.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.11.json"
+      ]
+    },
+    {
+      "version": "0.1.10",
+      "pub_date": "2026-12-21T17:49:52.6649109+08:00",
+      "release_notes": {
+        "en": "Reapply now repairs an existing File Explorer development extension using files bundled with Kaven Assistant. The app checks registration and file contents instead of comparing version numbers. Menu feedback stays above the action buttons and clears after a successful repair.",
+        "zh-CN": "“重新应用”现在可用应用内置文件修复已注册的资源管理器开发扩展。应用按注册状态和文件内容判断是否需要修复，不再按版本号提示。菜单提示统一显示在操作按钮上方，修复成功后警告自动消失。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.10.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.10.json"
+      ]
+    },
+    {
+      "version": "0.1.9",
+      "pub_date": "2026-12-21T17:24:56.5410141+08:00",
+      "release_notes": {
+        "en": "Tool windows now open relative to the window or tray icon you used. With the separately installed File Explorer extension 0.1.0.10, permanent deletion uses one movable dialog centered over the originating Explorer window. Long paths fit on one line and cancellation shows how many items were deleted.",
+        "zh-CN": "工具窗口会根据发起操作的窗口或托盘图标定位。配合单独安装的资源管理器扩展 0.1.0.10，永久删除的确认和进度共用一个可拖动的窗口，优先在来源窗口中居中显示。长路径单行显示，取消后可查看已删除的数量。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.9.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.9.json"
+      ]
+    },
+    {
+      "version": "0.1.8",
+      "pub_date": "2026-12-21T14:02:53.8535311+08:00",
+      "release_notes": {
+        "en": "Switch between Windows 11 and classic context menus and choose which menu icons to show. The app now follows the system language by default, checks for updates at startup and shows quiet reminders later. This release also improves deletion review, English tab layouts and title bar button highlights.",
+        "zh-CN": "可切换 Windows 11 和传统右键菜单，并单独隐藏菜单图标。应用默认跟随系统语言，启动时检查更新，后续以静默提示提醒新版本。改进了删除前的确认界面和英文标签页布局，标题栏按钮高亮改为直角。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.8.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.8.json"
+      ]
+    },
+    {
+      "version": "0.1.7",
+      "pub_date": "2026-12-18T11:08:12.7635623+08:00",
+      "release_notes": {
+        "en": "Confirmation dialogs now look and behave consistently across tools. The tray menu uses a common layout and displays full language names. Update downloads and installation now share a single progress view. Built-in browser menus and prompts are disabled in desktop windows.",
+        "zh-CN": "统一了各工具的确认对话框和托盘菜单布局，语言选项显示完整名称。下载和安装更新时，可在同一界面查看进度。桌面窗口不再显示浏览器自带的右键菜单和提示框。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.7.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.7.json"
+      ]
+    },
+    {
+      "version": "0.1.6",
+      "pub_date": "2026-12-17T15:54:12.4767633+08:00",
+      "release_notes": {
+        "en": "Monitor hardware temperatures with live charts and audible alarms. Set a default threshold and override it by device type or sensor. Open grouped tools from the main window or tray, choose which tools keep running when closed, and restore the size and position of each window. About now opens over the current page.",
+        "zh-CN": "新增硬件温度曲线和超温声音警报，支持设置全局默认阈值，并按设备类型或单个传感器单独调整。主窗口和托盘中的工具已按用途分组，每个工具可独立设置关闭后在后台运行，并记住窗口大小和位置。「关于」对话框现在会在当前页面上方打开。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.6.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.6.json"
+      ]
+    },
+    {
+      "version": "0.1.5",
+      "pub_date": "2026-12-16T17:48:58.6314133+08:00",
+      "release_notes": {
+        "en": "You can now rename the Kaven Assistant menu in File Explorer. When you select multiple files or folders and choose Open with VS Code, each item opens in its own window. Comparing two files still opens one diff view. These changes require the separately installed Kaven Explorer extension 0.1.0.8.",
+        "zh-CN": "资源管理器中的 Kaven Assistant 菜单现在可以自定义名称。多选文件或文件夹后，选择「用 VS Code 打开」会为每项单独打开一个窗口。比较两个文件时仍在同一窗口显示差异。这些改动需要单独安装或更新 Kaven 资源管理器扩展至 0.1.0.8。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.5.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.5.json"
+      ]
+    },
+    {
+      "version": "0.1.4",
+      "pub_date": "2026-12-16T15:41:42.6016933+08:00",
+      "release_notes": {
+        "en": "Export selected context menu items, merge them into your current menu, or restore defaults. Group separators stay with their commands. Settings now matches the other pages. The new VS Code commands and the All locations option require an updated Kaven Explorer extension, which is installed separately.",
+        "zh-CN": "右键菜单支持按需导出、合并导入和恢复默认配置，分隔线随菜单项保留。设置页布局和控件样式已统一。新增的用 VS Code 打开、比较两个文件和「所有位置」选项需要单独安装或更新 Kaven 资源管理器扩展。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.4.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.4.json"
+      ]
+    },
+    {
+      "version": "0.1.3",
+      "pub_date": "2026-12-15T11:41:23.4556194+08:00",
+      "release_notes": {
+        "en": "You can now turn on wraparound separately for left and right virtual desktop switching. Taskbar shortcuts use the position where you release the mouse side button. The About window opens centered and shows release notes in your language. Startup settings stay in sync with the tray menu, and the app checks for ongoing work before restarting.",
+        "zh-CN": "虚拟桌面可分别开启向左和向右循环切换。任务栏快捷操作按鼠标侧键松开时的位置触发。关于窗口居中打开，并按当前语言显示版本说明。启动设置与托盘菜单保持同步，重启应用前会检查是否有正在进行的操作。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.3.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.3.json"
+      ]
+    },
+    {
+      "version": "0.1.2",
+      "pub_date": "2026-12-12T16:54:16.3513026+08:00",
+      "release_notes": {
+        "en": "Moved About into a standalone window and unified public-data access for About and online wallpaper presets.",
+        "zh-CN": "关于页面改为独立窗口，统一关于页面与在线壁纸预设的公共数据访问。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.2.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.2.json"
+      ]
+    },
+    {
+      "version": "0.1.1",
+      "pub_date": "2026-12-12T13:21:46.785334+08:00",
+      "release_notes": {
+        "en": "Fixed an issue where switching sidebar pages could show the previous page or a blank content area.",
+        "zh-CN": "修复侧栏切换时内容区显示上一页或空白的问题。"
+      },
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.1.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.1.json"
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "pub_date": "2026-12-12T12:55:04.4202327+08:00",
+      "release_notes": {"zh-CN": "Kaven Assistant 0.1.0 首发。管理程序自启动和资源管理器右键菜单，支持虚拟桌面切换、壁纸、自动锁定、备份及托盘工具。"},
+      "urls": [
+        "https://public.data.kaven.xyz/json/kaven-assistant/0.1.0.json",
+        "https://public.data.wuwenkai.com/json/kaven-assistant/0.1.0.json"
+      ]
+    }
+  ]
+}

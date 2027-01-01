@@ -1,0 +1,17 @@
+{
+  "version": "0.1.14",
+  "release_notes": {
+    "en": "Improved taskbar mouse button detection when switching virtual desktops. Added timing logs to help diagnose delays when switching desktops or opening the tray menu.",
+    "zh-CN": "优化了在任务栏空白处使用鼠标侧键切换虚拟桌面时的响应速度。新增耗时日志，方便排查桌面切换和托盘右键菜单卡顿。"
+  },
+  "pub_date": "2026-12-28T15:35:39.0414514+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.14/Kaven-Assistant_0.1.14_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.14/Kaven-Assistant_0.1.14_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFNDTkwzcFk2NHZsR2RBb0Y1ZGlzcWxhMmlZTDFCM0dkUDN3OWZUQXVuZ3dLZ2laTXdsVlVmMERGUUQ2elZJbFlKbXhDeXVrZTByVDdib0tIVTBCV0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQzMzM4CWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS4xNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjE0CnM1N2VEN1M3U2V2Z3owek1sQUdMbUp3WG91MTd4anRRdUJlWlhSZ1prcTVKR1RVL0RPYXQveDQ5N1g5Z3VtaHlYbW8ybnRzczcxZDRzdWg2T2F6QUJBPT0K"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.1.7",
+  "release_notes": {
+    "en": "Confirmation dialogs now look and behave consistently across tools. The tray menu uses a common layout and displays full language names. Update downloads and installation now share a single progress view. Built-in browser menus and prompts are disabled in desktop windows.",
+    "zh-CN": "统一了各工具的确认对话框和托盘菜单布局，语言选项显示完整名称。下载和安装更新时，可在同一界面查看进度。桌面窗口不再显示浏览器自带的右键菜单和提示框。"
+  },
+  "pub_date": "2026-12-18T11:08:12.7635623+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.7/Kaven-Assistant_0.1.7_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.7/Kaven-Assistant_0.1.7_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcGRUT2xOYUp2YldKNkhHb200RjZVdUNXd29CdUVHdmdUbnYrYkgvMWZKNUpRa1lTMzRPQ2hRQXJ4TTZrMjY2MmNWU3orT2JaSVdmY29ZRG8yWlFYRUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTYzMjkyCWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS43X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNwpENUxTdy9WUWthcHhxejJYYmIvWG1OTTF3eDMxN2tUTmFGalYxT3Bka00rdnpCcGpOQVVRbks1WU9xVHFjM3NrZnFqNG56VDB3S3praXFmdTlLU05Edz09Cg=="
+    }
+  }
+}

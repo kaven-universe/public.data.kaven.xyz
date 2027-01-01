@@ -1,0 +1,18 @@
+{
+  "version": "0.1.13",
+  "channel": "stable",
+  "release_notes": {
+    "en": "- Wake the screenshot overlay earlier and encode the image while detecting windows to reduce waiting time.\n- Log separate capture, encoding and window detection times to help diagnose slow screenshots.\n- Stagger Windows sign-in launches and automatic update checks to reduce contention at startup.",
+    "zh-CN": "- 截图时提前唤醒选区浮层，同时进行图片编码和窗口识别，缩短等待时间。\n- 分别记录画面采集、图片编码和窗口识别耗时，方便排查截图卡顿。\n- 错开 Windows 登录自启动和自动更新检查的时间，减少启动时的资源争用。"
+  },
+  "pub_date": "2027-01-01T08:09:54.4097786+08:00",
+  "platforms": {
+    "windows-x86_64": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-capture/releases/download/0.1.13/Kaven-Capture_0.1.13_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-capture/releases/download/0.1.13/Kaven-Capture_0.1.13_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQkM4dUdOVWg2ZHVSdEtKa1V6cEVOeHM1NGovYjlXR1FYTGNENS9PUWJWK3hLSG95MWxTTUxERWRRZUdWL1pDU3NBRkRoNUs0MXFDWXJJNUxjTjgycVFxWVNDcVFOVlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzYyMTk0CWZpbGU6S2F2ZW4tQ2FwdHVyZV8wLjEuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS4xMwpxcjdjY0hhOUtNUERxWlFvZUxYcDR0NFcxbFdGSnIyVkhHNnhuWXozOVhESVpkdGQzaWwvWWFWZEp1Ri9UTjkzWGdES3BSYTNkVjhCcFZOUTloeUJCQT09Cg=="
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "0.1.15",
+  "release_notes": {
+    "en": "Reapply now skips unnecessary registration and asks before closing a busy Kaven menu extension. Extension package versions now follow Assistant releases. Windows sign-in launches and automatic update checks are staggered to reduce startup load.",
+    "zh-CN": "右键菜单扩展正常时，重新应用会跳过重复注册。扩展被占用时，可确认关闭该扩展并重试。扩展包版本随助手版本同步更新。登录 Windows 后，应用启动和自动更新检查会错开执行，减少启动时的负载。"
+  },
+  "pub_date": "2027-01-01T08:07:44.4800042+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-assistant/releases/download/0.1.15/Kaven-Assistant_0.1.15_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-assistant/releases/download/0.1.15/Kaven-Assistant_0.1.15_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSkFlYWR5djJKcFRyczVtbWxMSzladmU4TkV0TjlRdFhzQm9xdUZRTmswemI3U08zN1FrcXNxYTVtSE5RalRucllhcFBaKy9GZWozcTdiZWFXRzlPNEFoRE1nRU9WOGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzYyMDY0CWZpbGU6S2F2ZW4gQXNzaXN0YW50XzAuMS4xNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjE1CmdmeDVwVTltekpaejYwKzE0NFhxVGhsMjFQdEd4OE1uVjUraGJrR1NlRlFodnNOM3NuVXVCdm1ra0dSMjJsR3RGOE81aUQzS3RNUnYxMVBueWlZNUR3PT0K"
+    }
+  }
+}

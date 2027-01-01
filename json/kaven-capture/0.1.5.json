@@ -1,0 +1,18 @@
+{
+  "version": "0.1.5",
+  "channel": "stable",
+  "release_notes": {
+    "en": "- Recreate screenshot overlay windows after 15 minutes of inactivity to address animation and blur on the next capture.\n- Separate elevated Windows sign-in startup from manual launch, and add a guarded restart action to the tray.\n- Improve About window placement and focus, and show localized release notes.",
+    "zh-CN": "- 截图遮罩隐藏超过 15 分钟后重新创建，以解决下次截图时的动画与模糊。\n- 将 Windows 管理员登录自启动与手动启动分开，并在托盘增加带检查的重启操作。\n- 改进「关于」窗口的定位和焦点行为，并显示本地化版本说明。"
+  },
+  "pub_date": "2026-12-15T17:44:42.2695797+08:00",
+  "platforms": {
+    "windows-x86_64": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-capture/releases/download/0.1.5/Kaven-Capture_0.1.5_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-capture/releases/download/0.1.5/Kaven-Capture_0.1.5_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUQkM4dUdOVWg2ZGs4cXRFSTRWVlpVdnQ5UjJZLzgwZkJBcklicFdVejIvejU3LzBwdXJocHYvN3pTZkpIMnVNaDM0RDZLL1VveVlPdE5aUGhmZVltc3VHR0Roa0wrRGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzI3ODgxCWZpbGU6S2F2ZW4tQ2FwdHVyZV8wLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjUKbU9CaTliay9Id3p6Zm1naGJrcGt5VENYVjBjRks5VE41TmVYNHZzM0VsclZ6dS9QaEdBeExBZU95UjArRDZjM2llOFFDbVJzV2VDamJEVWoyc0ZqRHc9PQo="
+    }
+  }
+}

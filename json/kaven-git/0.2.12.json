@@ -1,0 +1,17 @@
+{
+  "version": "0.2.12",
+  "release_notes": {
+    "en": "# Kaven Git 0.2.12\n\n- Organize repositories into collapsible groups. Drag repositories between groups, or filter and select multiple repositories in the group editor. Recent and All update automatically.\n- Fetch, pull or push a group in one window. Review pull and push targets before starting, then follow each repository's commands and results. Group operations have their own auto-close preference.\n- Right-click a repository to sync it, copy its path or open it in local tools without switching the active workspace.\n- Drop multiple repository folders at once. Kaven Git loads each repository when you select it.\n- Filter stashes by reference, message or object ID. Search fields now show a single clear button.\n- New workspace windows take their launch location into account. Toolbar icons now use a consistent style.\n\n## Compatibility\n\nExisting settings and repositories are preserved. Groups are stored locally. Group pulls require a clean worktree and a fast-forward update. Group pushes never force updates.",
+    "zh-CN": "# Kaven Git 0.2.12\n\n- 支持可折叠的仓库分组。可拖动仓库调整分组，也可在编辑分组时筛选和批量选择仓库。「最近」和「全部」由程序自动维护。\n- 支持按组抓取、拉取和推送。拉取和推送前可核对目标，执行时可在同一窗口查看每个仓库的命令和结果。分组操作可单独设置自动关闭。\n- 右键点击仓库即可同步、复制路径或用本地工具打开，无需切换当前工作区。\n- 一次拖入多个仓库目录时，选中仓库后才加载其内容，减少添加时的等待。\n- 支持按引用、消息或对象 ID 筛选暂存记录（Stash）。搜索框只显示一个清除按钮。\n- 根据启动来源调整新工作区窗口的位置，统一工具栏图标样式。\n\n## 兼容性\n\n保留现有设置和仓库列表，分组保存在本机。分组拉取仅支持工作区干净且可快进的仓库，分组推送不会强制覆盖远端分支。"
+  },
+  "pub_date": "2026-12-29T09:37:46.2237243+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-git/releases/download/0.2.12/Kaven.Git_0.2.12_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-git/releases/download/0.2.12/Kaven.Git_0.2.12_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQURwN0dwUHdTSmRkMGo2QzcxbUc1QWxZZ0NVSHUydmYvYXg5MmtpNG54eXdGeHN5UXdrakhZYU5ESDJmT2FjcVpsNEJCUmlkeE05dFM2ZDhqYW5adWxRb1VkbGg5YmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA4MjY2CWZpbGU6S2F2ZW4gR2l0XzAuMi4xMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEyCkgwaGdnaEd5M3M0dU9MQ21VM1MxUStRbGpBeVVTUWhIQTFnMUJ4bk5aQjc3ejh0OCtrcUpoSEZPM0h2TUlja3Voc1JpNHFFZlhKSm5oOFRZYnpSSEJnPT0K"
+    }
+  }
+}

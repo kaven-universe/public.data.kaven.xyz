@@ -1,0 +1,17 @@
+{
+  "version": "0.2.13",
+  "release_notes": {
+    "en": "# Kaven Git 0.2.13\n\n- The repository picker shows how many commits each current branch is behind (↓) or ahead (↑) of its upstream. Use Fetch to refresh the comparison.\n- If pruning fails because remote branch names differ only by case, you can retry Fetch without pruning.\n- Group sync previews use the same footer layout as other Git dialogs. Use the top-right close button to dismiss the preview.\n- Windows sign-in launches and automatic update checks are staggered to reduce simultaneous startup work.\n\n## Compatibility\n\nExisting repositories and settings are preserved. Opening the repository picker compares local references without contacting remotes. Retrying without pruning leaves stale remote-tracking references in place.",
+    "zh-CN": "# Kaven Git 0.2.13\n\n- 仓库列表显示各仓库当前分支相对上游待拉取（↓）和待推送（↑）的提交数。执行抓取后可查看最新差异。\n- 如果远程分支名仅大小写不同，导致清理失效引用时发生冲突，可以跳过清理并重试抓取。\n- 分组同步预览的底部布局与其他 Git 对话框保持一致。点击右上角关闭按钮即可退出预览。\n- Windows 登录时错开应用启动和自动更新检查的时间，减少集中启动时的资源占用。\n\n## 兼容性\n\n保留现有仓库和设置。打开仓库列表时仅比较本地引用，不访问远程仓库。跳过清理重试抓取时，失效的远程跟踪引用会保留在本地。"
+  },
+  "pub_date": "2027-01-01T08:09:25.1019821+08:00",
+  "platforms": {
+    "windows-x86_64-nsis": {
+      "urls": [
+        "https://github.com/kaven-universe/kaven-git/releases/download/0.2.13/Kaven.Git_0.2.13_x64-setup.exe",
+        "https://gitee.com/kaven-universe/kaven-git/releases/download/0.2.13/Kaven.Git_0.2.13_x64-setup.exe"
+      ],
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTQURwN0dwUHdTSllDNVJ0bU1SM3BwR2VGc1YrZ3hOeG9acTFYemRQejJSMVVFMlBRWXo5WVFsVDRHeGNxT0JSdFRlMlJZTnpCMlRqbS94ZU1WdlRPdjlDZVplN3RaOVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzYyMTY1CWZpbGU6S2F2ZW4gR2l0XzAuMi4xM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEzClRNZC91cUFyTEo3RlVhN1VpdU1XMFZSbXo5ZmNtWGptMTA4alhFejJYRlZlOThoNUNGaHBDNmF3bU5sancxajRkL0tHWEtUT21LNThXN1pkWTFHUURnPT0K"
+    }
+  }
+}
